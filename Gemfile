@@ -9,7 +9,7 @@ gem "jekyll", "~> 4.4"
 gem "just-the-docs", "~> 0.12.0"
 
 gem "exifr", "~> 1.3"
-gem "rmagick", "~> 5.3.0"
+gem "rmagick", "~> 7"
 
 # Compatibility with Ruby 3.4+
 gem "csv"
